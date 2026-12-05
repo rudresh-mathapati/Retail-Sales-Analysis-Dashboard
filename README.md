@@ -172,7 +172,24 @@ Retail-Sales-Analysis-Dashboard/
 └── README.md
 ```
 
-## 10. Conclusion
+## 10. Dashboard Previews
+
+### 1. Sales Overview
+![Sales Overview](Screenshots/Dashboard_1_Sales_Overview.png)
+
+### 2. Regional Sales Analysis
+![Regional Sales Analysis](Screenshots/Dashboard_2_Regional_Sales_Analysis.png)
+
+### 3. Sales & Profit Analysis
+![Sales & Profit Analysis](Screenshots/Dashboard_3_Sales_Profit_Analysis.png)
+
+### 4. Customer & Category Analysis
+![Customer & Category Analysis](Screenshots/Dashboard_4_Customer_Category_Analysis.png)
+
+### 5. Product Performance
+![Product Performance](Screenshots/Dashboard_5_Product_Performance.png)
+
+## 11. Conclusion
 
 This project demonstrates the practical application of Microsoft Power BI in analyzing retail business data and converting it into meaningful business insights.
 
