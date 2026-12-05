@@ -157,7 +157,15 @@ The dashboard includes five major KPIs:
 Retail-Sales-Analysis-Dashboard/
 │
 ├── Dataset/
+│   ├── sales_data.csv
 │   └── README.md
+│
+├── Screenshots/
+│   ├── Dashboard_1_Sales_Overview.png
+│   ├── Dashboard_2_Regional_Analysis.png
+│   ├── Dashboard_3_Sales_Profit_Analysis.png
+│   ├── Dashboard_4_Customer_Category_Analysis.png
+│   └── Dashboard_5_Product_Performance.png
 │
 ├── Retail_Sales_Analysis_Dashboard.pbix
 │
